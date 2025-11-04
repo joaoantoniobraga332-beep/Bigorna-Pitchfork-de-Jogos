@@ -1,0 +1,251 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url("thumb-1920-1120921.jpg");
+  color: #f0f0f0;
+}
+
+header {
+  background-color: #1e1e1e;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #ff4444;
+}
+
+header p {
+  margin: 5px 0 15px;
+  font-style: italic;
+  color: #ccc;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff4444;
+}
+
+/* ======== SUBMENU ======== */
+#submenu-reviews {
+  background-color: #252525;
+  padding: 10px;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+#submenu-reviews ul {
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+#submenu-reviews a:hover {
+  text-decoration: underline;
+}
+
+/* Quando aparece */
+#submenu-reviews.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* ======== REVIEWS ======== */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 40px 10%;
+}
+
+.review-section {
+  background-color: #1c1c1c;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.review-section.alt {
+  background-color: #2a2a2a;
+}
+
+.review-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* IMAGEM FIXA */
+.review-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255,68,68,0.3);
+}
+
+/* TEXTO */
+.review-content {
+  flex: 1;
+}
+
+.review-content h2 {
+  margin-top: 0;
+  color: #ff4444;
+}
+
+.review-content p {
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* NOTA */
+.review-score {
+  font-size: 1.2em;
+  font-weight: bold;
+  background-color: #ff4444;
+  color: #fff;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(255,68,68,0.3);
+}
+
+.review-score span {
+  font-size: 1.5em;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e1e1e;
+  color: #999;
+  font-size: 0.9em;
+}
+
+.pagtitulo{
+  color: #ff4444;
+  text-align: center;
+}
+
+/* ======== NOTÍCIAS ======== */
+.news-page {
+  padding: 40px 10%;
+}
+
+.news-page h2 {
+  color: #ff4444;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.news-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.news-item:hover {
+  transform: translateY(-5px);
+}
+
+.news-item img {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.news-content {
+  flex: 1;
+  padding: 20px;
+  min-width: 250px;
+}
+
+.news-content h3 {
+  color: #ff4444;
+  margin-top: 0;
+}
+
+.news-content p {
+  line-height: 1.5;
+  color: #ddd;
+}
+
+/* ======== LISTAS E GUIAS ======== */
+.lists-page {
+  padding: 40px 10%;
+}
+
+.lists-page h2 {
+  color: #ff4444;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.list-card {
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.list-card:hover {
+  transform: translateY(-5px);
+}
+
+.list-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.list-card h3 {
+  color: #ff4444;
+  margin: 15px;
+}
+
+.list-card p {
+  margin: 0 15px 20px;
+  color: #ddd;
+  line-height: 1.4;
+}
+
+
